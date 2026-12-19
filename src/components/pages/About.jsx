@@ -1,8 +1,8 @@
 export default function About() {
   return (
-    <main style={{ padding: 24 }}>
-      <h1>About Us</h1>
-      <p>This is the About page of my React app built with Vite and React Router.</p>
+    <main className="container">
+      <h2>About Us</h2>
+      <p>This website is a class project built with React, Vite, React Router and Firebase.</p>
     </main>
   );
 }

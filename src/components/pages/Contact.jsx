@@ -1,12 +1,18 @@
 export default function Contact() {
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    alert("Message sent!");
+    e.target.reset();
+  };
+
   return (
-    <main style={{ padding: 24 }}>
-      <h1>Contact Us</h1>
-      <form style={{ display: "flex", flexDirection: "column", gap: 12, maxWidth: 320 }}>
-        <input type="text" placeholder="Your name" />
-        <input type="email" placeholder="Your email" />
-        <textarea placeholder="Your message" rows={4} />
-        <button type="submit">Send</button>
+    <main className="container">
+      <h2>Contact Us</h2>
+      <form className="form" onSubmit={handleSubmit}>
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Your email" required />
+        <textarea placeholder="Your message" rows={4} required />
+        <button className="btn" type="submit">Send</button>
       </form>
     </main>
   );
