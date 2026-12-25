@@ -10,7 +10,9 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <Navbar />
-      <App />
+      <div className="flex-1 flex flex-col">
+        <App />
+      </div>
       <Footer />
     </BrowserRouter>
   </StrictMode>,
